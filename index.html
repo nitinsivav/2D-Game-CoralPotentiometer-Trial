@@ -1,5 +1,45 @@
 <!doctype html>
 <html lang="en">
-  <head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>Coral Potentiometer</title><link rel="stylesheet" href="style.css" /></head>
-  <body><main class="app"><header><h1>Coral Potentiometer</h1><b id="level">Reef Calibration</b></header><section class="hud"><span>Target <b id="target">7.2V / 4.8V</b></span><span>Left <b id="left">6.0V</b></span><span>Right <b id="right">6.0V</b></span><span>Calibrate <b id="progress">0%</b></span><span id="tide">Still water</span></section><section class="board"><div id="overlay"><h2>Calibrate the reef</h2><p>Use A/D, arrow keys, or drag the amber wiper. Match the target and hold it steady.</p><button id="start">Start</button></div><canvas id="game" tabindex="0" aria-label="Coral Potentiometer game"></canvas></section><div class="controls"><button id="pause">Pause</button><button id="restart">Restart</button><button id="sound" aria-pressed="false">Sound off</button></div><p id="status" role="status">Ready.</p></main><script type="module" src="js/main.js"></script></body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Coral Potentiometer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Coral Potentiometer</h1>
+        <b id="level">Reef Calibration</b>
+      </header>
+      <section class="hud">
+        <span>Target <b id="target">7.2V / 4.8V</b></span
+        ><span>Left <b id="left">6.0V</b></span
+        ><span>Right <b id="right">6.0V</b></span
+        ><span>Calibrate <b id="progress">0%</b></span
+        ><span id="tide">Still water</span>
+      </section>
+      <section class="board">
+        <div id="overlay">
+          <h2>Calibrate the reef</h2>
+          <p>
+            Use A/D, arrow keys, or drag the amber wiper. Match the target and
+            hold it steady.
+          </p>
+          <button id="start">Start</button>
+        </div>
+        <canvas
+          id="game"
+          tabindex="0"
+          aria-label="Coral Potentiometer game"
+        ></canvas>
+      </section>
+      <div class="controls">
+        <button id="pause">Pause</button><button id="restart">Restart</button
+        ><button id="sound" aria-pressed="false">Sound off</button>
+      </div>
+      <p id="status" role="status">Ready.</p>
+    </main>
+    <script type="module" src="js/main.js"></script>
+  </body>
 </html>
